@@ -23,7 +23,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @keyframes drift{to{transform:translate3d(6%,8%,0) scale(1.1)}}
 
 .site-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px var(--gutter);background:rgba(0,0,0,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.wordmark{font:600 22px var(--serif);text-decoration:none;color:var(--accent);min-height:44px;display:flex;align-items:center}
+.wordmark{font:italic 500 30px 'Cormorant Garamond',var(--serif);letter-spacing:.01em;text-decoration:none;color:#f7f3ec;min-height:44px;display:flex;align-items:center}
 .site-header nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
 .site-header nav a{padding:0 10px;min-height:44px;display:flex;align-items:center;color:var(--muted);text-decoration:none;font-size:15px}
 .site-header nav a:hover{color:var(--text)}
