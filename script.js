@@ -95,4 +95,17 @@
     });
   }
 
+  /* ---------- WhatsApp links: address is built only on a click, so scrapers don't find it in the page ---------- */
+  var chatCode = [61,59,56,63,62,61,64,62,61,64,56,64];
+  $$('a[data-chat]').forEach(function (a) {
+    var idle = a.getAttribute('href');
+    function build() {
+      var n = chatCode.slice().reverse().map(function (c) { return String.fromCharCode(c - 7); }).join('');
+      a.href = 'https://wa.me/' + n + '?text=' + encodeURIComponent(a.getAttribute('data-chat'));
+      setTimeout(function () { a.setAttribute('href', idle); }, 0);
+    }
+    a.addEventListener('click', build);
+    a.addEventListener('auxclick', build);
+  });
+
 })();
